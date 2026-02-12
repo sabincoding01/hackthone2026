@@ -10,6 +10,7 @@ import AmbulanceForm from "./components/AmbulanceForm";
 
 import Tracking from "./pages/Tracking";
 import SymptomChecker from "./pages/SymptomChecker";
+import ScannerPage from "./pages/QrScanner";
 
 function App() {
   return (
@@ -22,6 +23,7 @@ function App() {
         <Route path="/tips" element={<Tips />} />
         <Route path="/tracking" element={<Tracking />} />
         <Route path="/ambulance-booking" element={<AmbulanceForm />} />
+        <Route path="/scanner" element={<ScannerPage/>} />
         <Route path="/symptom-checker" element={<SymptomChecker />} />
       </Routes>
     </BrowserRouter>
