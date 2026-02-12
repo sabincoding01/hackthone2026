@@ -1,7 +1,10 @@
 import { defineConfig } from "vite";
+import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
 
 export default defineConfig({
-  colors: { ecoGray: "#F0EFEE" }, // custom name for your color },
-  plugins: [tailwindcss()],
+  plugins: [react(), tailwindcss()],
+  optimizeDeps: {
+    include: ["leaflet", "react-leaflet"],
+  },
 });
